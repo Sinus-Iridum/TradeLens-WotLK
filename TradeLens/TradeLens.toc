@@ -1,0 +1,15 @@
+## X-GitHub-Repository: https://github.com/Sinus-Iridum/TradeLens-WotLK
+## X-GitHub: https://github.com/Sinus-Iridum
+## Interface: 30300
+## Title: TradeLens
+## Notes: Trade monitoring, configuration GUI, global profiles, and persistent completed-trade ledger for WoW 3.3.5a.
+## Author: Sinus_Iridum
+## Version: 1.02.002
+## X-TradeLensBuild: WotLK 3.3.5a v1.02.002
+## X-Maintainer: Sinus_Iridum
+## SavedVariables: TradeLensDB
+
+TradeLens.lua
+TradeLens_Ledger.lua
+TradeLens_Config.lua
+TradeLens_UI.lua

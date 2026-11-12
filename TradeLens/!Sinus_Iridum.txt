@@ -1,0 +1,62 @@
+TradeLens for WoW 3.3.5a
+Maintainer: Sinus_Iridum
+GitHub profile: https://github.com/Sinus-Iridum
+Project page: https://github.com/Sinus-Iridum/TradeLens-WotLK
+
+v1.02.002
+- Added the full release history and the missing per-version changelogs.
+- Updated the release version and maintainer links.
+
+v1.02.001
+- Fixed ledger edit-box rendering and added deletion of individual entries.
+
+v1.02.000
+- Added a global master enable/disable switch in the configuration GUI and /tradelens
+  enable|disable commands.
+- Added a dedicated Trade Ledger window with a scrollable record list, detail view,
+  partner search, item search, character dropdown, and optional profile filter.
+- Added a confirmed clear-ledger action and a 1,000-record safety cap that discards
+  the oldest record when the cap is exceeded.
+
+v1.01.004
+- Added title-bar dragging for the TradeLens trade panel; item rows and action buttons
+  remain independently clickable.
+- Added a Lock panel position checkbox to the configuration GUI to prevent accidental
+  movement.
+- Saved dragged position as horizontal/vertical offsets relative to Blizzard's trade
+  window, so the placement is reused across trades, reloads, and characters through
+  the active global profile.
+
+v1.01.003
+- Applied the full-width dark inset background, grey border, small readable font, and
+  gold focus border to Scale, Horizontal gap, Vertical offset, and History batches.
+
+v1.01.002
+- Rebuilt the configuration window with a clearer classic WoW layout, grouped
+  sections, consistent field sizing, and better spacing.
+- Replaced the tiny profile arrows with a native profile dropdown.
+- Added explicit descriptions and separate controls for Informational and Review
+  Confirmation modes.
+
+v1.01.001
+- Fixed silent configuration entry points: /tradelens config and the Settings button
+  now use the same explicit GUI-open routine.
+- Removed dependency on UIDropDownMenu helpers for profile selection; profiles can be
+  cycled with < and > buttons.
+- Improved configuration-window profile controls and field alignment.
+
+v1.01.000
+- Added a dedicated in-game configuration window, intended to be accessible via
+  /tradelens config or the Settings button on the trade panel.
+- Added global profiles shared across characters, with Default as the permanent main
+  profile.
+- Added profile selection, creation, copying, renaming, deletion with confirmation,
+  and reset-to-default settings.
+
+v1.00.000
+- Added the right-docked TradeLens companion panel beside Blizzard's original trade
+  window.
+- Added summaries for both sides' items, quantities, and gold.
+- Added prominent trade-change warnings, persistent acknowledgment, and session change
+  history.
+

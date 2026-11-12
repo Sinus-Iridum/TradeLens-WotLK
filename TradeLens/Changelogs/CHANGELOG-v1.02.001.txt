@@ -1,0 +1,3 @@
+TradeLens v1.02.001
+
+- Fixed ledger edit-box rendering and added deletion of individual entries.

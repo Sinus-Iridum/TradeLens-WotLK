@@ -1,0 +1,7 @@
+TradeLens v1.00.000
+
+- Added the right-docked TradeLens companion panel beside Blizzard's original trade
+  window.
+- Added summaries for both sides' items, quantities, and gold.
+- Added prominent trade-change warnings, persistent acknowledgment, and session change
+  history.

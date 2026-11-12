@@ -1,0 +1,9 @@
+TradeLens v1.01.004
+
+- Added title-bar dragging for the TradeLens trade panel; item rows and action buttons
+  remain independently clickable.
+- Added a Lock panel position checkbox to the configuration GUI to prevent accidental
+  movement.
+- Saved dragged position as horizontal/vertical offsets relative to Blizzard's trade
+  window, so the placement is reused across trades, reloads, and characters through
+  the active global profile.

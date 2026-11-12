@@ -1,0 +1,7 @@
+TradeLens v1.01.001
+
+- Fixed silent configuration entry points: /tradelens config and the Settings button
+  now use the same explicit GUI-open routine.
+- Removed dependency on UIDropDownMenu helpers for profile selection; profiles can be
+  cycled with < and > buttons.
+- Improved configuration-window profile controls and field alignment.

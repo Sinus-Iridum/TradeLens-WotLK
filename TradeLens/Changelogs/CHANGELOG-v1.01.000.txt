@@ -1,0 +1,8 @@
+TradeLens v1.01.000
+
+- Added a dedicated in-game configuration window, intended to be accessible via
+  /tradelens config or the Settings button on the trade panel.
+- Added global profiles shared across characters, with Default as the permanent main
+  profile.
+- Added profile selection, creation, copying, renaming, deletion with confirmation,
+  and reset-to-default settings.

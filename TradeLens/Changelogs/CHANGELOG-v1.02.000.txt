@@ -1,0 +1,8 @@
+TradeLens v1.02.000
+
+- Added a global master enable/disable switch in the configuration GUI and /tradelens
+  enable|disable commands.
+- Added a dedicated Trade Ledger window with a scrollable record list, detail view,
+  partner search, item search, character dropdown, and optional profile filter.
+- Added a confirmed clear-ledger action and a 1,000-record safety cap that discards
+  the oldest record when the cap is exceeded.

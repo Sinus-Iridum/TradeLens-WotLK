@@ -1,0 +1,66 @@
+TradeLens changelog
+WoW WotLK 3.3.5a | Author / Maintainer: Sinus_Iridum
+
+1.02.001 - Ledger edit-box rendering and per-entry deletion hotfix
+- Replaced the Trade Ledger Partner and Item search fields' InputBoxTemplate with the same plain EditBox + explicit backdrop pattern used by ButtonForge's BF_UI_CreateEditBox / Subprofile name field, fixing border-only/clipped rendering on translucent WotLK frames.
+- Added a Delete Entry... button to the selected trade's detail pane, with a confirmation dialog, so individual saved transactions can be removed without clearing the entire database.
+- Renamed the destructive whole-database button to Clear All... to make the difference explicit.
+- Deleting one entry preserves remaining records and their original IDs; the ledger refreshes selection and filters immediately afterward.
+
+1.02.000 - Master switch and persistent Trade Ledger
+- Added a global master enable/disable switch in the configuration GUI and /tradelens enable|disable commands. Disabling TradeLens hides its panel and stops monitoring while preserving settings, profiles, and saved ledger records; Blizzard's native trade window remains untouched.
+- Added a persistent Trade Ledger, separate from the current-trade quick change history, with completed trade records, timestamp, partner, character, profile attribution, item names/links and stack quantities where observable, and gold paid/received.
+- Added a dedicated Trade Ledger window with a scrollable record list, detail view, partner search, item search, character dropdown, and optional profile filter.
+- Profile filtering is OFF by default, so all completed trades appear regardless of profile. When a trade completes, its active profile and character are stored; the starting profile is also retained if the profile changed mid-trade. Profile and character filters combine independently; historical records retain their original attribution even if profiles are later renamed or deleted.
+- Added a confirmed clear-ledger action and a 1,000-record safety cap that discards the oldest record when the cap is exceeded.
+- Completed trades are committed only when both acceptance states were observed and no subsequent offer mutation/cancel was observed before TRADE_CLOSED. Private-server event differences require in-client verification; this is a conservative event-based heuristic, not a server-confirmed receipt API.
+- Kept the quick change history session-only and distinct from the persistent Trade Ledger.
+
+
+1.01.004 - Draggable panel and position lock
+- Added title-bar dragging for the TradeLens trade panel; item rows and action buttons remain independently clickable.
+- Saved dragged position as horizontal/vertical offsets relative to Blizzard's trade window, so the placement is reused across trades, reloads, and characters through the active global profile.
+- Added a Lock panel position checkbox to the configuration GUI to prevent accidental movement.
+- Kept numeric position controls and expanded offsets to support moving the panel left/right and above/below the trade window.
+- Reset layout now restores the default offset, scale, and unlocked state.
+- Enabled screen clamping to reduce the chance of dragging the panel offscreen.
+
+1.01.003 - ButtonForge-style numeric edit fields
+- Replaced the four panel-layout/history numeric inputs with ButtonForge's plain EditBox + explicit backdrop pattern, matching its Subprofile name field treatment instead of InputBoxTemplate's clipped left/middle/right textures.
+- Applied the full-width dark inset background, grey border, small readable font, and gold focus border to Scale, Horizontal gap, Vertical offset, and History batches.
+- Kept the existing values, validation ranges, centered numeric text, and Apply/Reset behavior unchanged.
+
+1.01.002 - Configuration redesign and side-specific change warnings
+- Rebuilt the configuration window with a clearer classic WoW layout, grouped sections, consistent field sizing, and better spacing.
+- Replaced the tiny profile arrows with a native profile dropdown.
+- Restyled text and numeric edit boxes using a consistent inset-field layout inspired by ButtonForge's classic WoW controls.
+- Added explicit descriptions and separate controls for Informational and Review Confirmation modes.
+- Informational alerts now clear automatically after five seconds while their history entries remain; Review Confirmation stays pending until acknowledged and resets after a new detected change.
+- Added an optional setting to ignore your own item/gold changes while still detecting the other player's changes.
+- Split change alerts into two distinct boxes, one beneath each player's six-slot offer, so the side that changed is clear.
+- Preserved all six slot positions on both sides, including empty slots.
+
+1.01.001 - Configuration GUI hotfix and aligned trade slots
+- Fixed silent configuration entry points: /tradelens config and the Settings button now use the same explicit GUI-open routine.
+- Configuration GUI initialization errors are reported in chat rather than failing silently.
+- Removed dependency on UIDropDownMenu helpers for profile selection; profiles can be cycled with < and > buttons.
+- Preserved all six item-slot rows on both sides, including empty positions, for easy slot-to-slot comparison.
+- Compact summary now tightens row spacing instead of hiding empty slots.
+- Improved configuration-window profile controls and field alignment.
+- Retained global profiles, permanent Default profile, and safe custom-profile operations.
+
+1.01.000 - Configuration GUI, global profiles, and change-history cleanup
+- Added a dedicated in-game configuration window, intended to be accessible via /tradelens config or the Settings button on the trade panel.
+- Added global profiles shared across characters, with Default as the permanent main profile.
+- Added profile selection, creation, copying, renaming, deletion with confirmation, and reset-to-default settings.
+- Migrated existing 1.00.000 flat settings into the Default profile so upgrades preserve preferences.
+- Added configurable warning mode, sound, history visibility, compact summary, high-contrast warnings, panel scale, and offsets.
+- Normalized trade snapshots and waited for stable repeated observations before recording changes.
+- Grouped related changes into a single chronological history batch to reduce duplicate/noisy entries.
+
+1.00.000 - Initial release
+- Added the right-docked TradeLens companion panel beside Blizzard's original trade window.
+- Added summaries for both sides' items, quantities, and gold.
+- Added prominent trade-change warnings, persistent acknowledgment, and session change history.
+- Added informational and review-confirmation modes.
+- Added sound and history toggles plus slash commands.

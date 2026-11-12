@@ -1,0 +1,4 @@
+TradeLens v1.01.003
+
+- Applied the full-width dark inset background, grey border, small readable font, and
+  gold focus border to Scale, Horizontal gap, Vertical offset, and History batches.

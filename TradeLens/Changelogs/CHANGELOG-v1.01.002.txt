@@ -1,0 +1,7 @@
+TradeLens v1.01.002
+
+- Rebuilt the configuration window with a clearer classic WoW layout, grouped
+  sections, consistent field sizing, and better spacing.
+- Replaced the tiny profile arrows with a native profile dropdown.
+- Added explicit descriptions and separate controls for Informational and Review
+  Confirmation modes.
